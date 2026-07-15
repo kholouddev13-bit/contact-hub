@@ -1,0 +1,14 @@
+
+
+@media (max-width: 767px){
+  .app-header{ padding:12px 16px; }
+  .brand-title{ font-size:1.1rem; }
+  .stat-card{ padding:16px; }
+  .stat-value{ font-size:1.35rem; }
+  .section-title{ font-size:1.25rem; }
+  .modal-body{ padding:18px; }
+}
+
+@media (max-width: 991px){
+  .side-panel{ margin-top:4px; }
+}
